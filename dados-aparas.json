@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T14:27:04.372Z",
+  "geradoEm": "2026-11-30T16:36:47.009Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -5295,6 +5295,66 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-11-30T14:27:04.377Z"
+      },
+      {
+        "id": "1796056607009_98ptdp",
+        "data": "2026-11-02",
+        "tipo": "compra_bobina",
+        "peso": 31550,
+        "parceiro": "PIQUIRI INDUSTRIA E COMERCIO DE PAPEIS LTDA",
+        "nota": "27898",
+        "arquivo": "compras de papel maculatura.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T16:36:47.009Z"
+      },
+      {
+        "id": "1796056607010_rqs7im",
+        "data": "2026-11-03",
+        "tipo": "compra_bobina",
+        "peso": 66280,
+        "parceiro": "PIQUIRI INDUSTRIA E COMERCIO DE PAPEIS LTDA",
+        "nota": "27900",
+        "arquivo": "compras de papel maculatura.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T16:36:47.010Z"
+      },
+      {
+        "id": "1796056607011_gaxunt",
+        "data": "2026-11-09",
+        "tipo": "compra_bobina",
+        "peso": 66440,
+        "parceiro": "PIQUIRI INDUSTRIA E COMERCIO DE PAPEIS LTDA",
+        "nota": "27945",
+        "arquivo": "compras de papel maculatura.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T16:36:47.011Z"
+      },
+      {
+        "id": "1796056607012_3unyq0",
+        "data": "2026-11-14",
+        "tipo": "compra_bobina",
+        "peso": 120270,
+        "parceiro": "PIQUIRI INDUSTRIA E COMERCIO DE PAPEIS LTDA",
+        "nota": "27974",
+        "arquivo": "compras de papel maculatura.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T16:36:47.012Z"
+      },
+      {
+        "id": "1796056607013_q75ze1",
+        "data": "2026-11-19",
+        "tipo": "compra_bobina",
+        "peso": 71800,
+        "parceiro": "PIQUIRI INDUSTRIA E COMERCIO DE PAPEIS LTDA",
+        "nota": "28015",
+        "arquivo": "compras de papel maculatura.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T16:36:47.013Z"
       }
     ]
   },
