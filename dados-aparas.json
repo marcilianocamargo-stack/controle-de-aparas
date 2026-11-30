@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-27T13:52:25.716Z",
+  "geradoEm": "2026-11-30T14:27:04.372Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -5223,6 +5223,78 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-11-27T13:52:25.745Z"
+      },
+      {
+        "id": "1796048824372_sa84ti",
+        "data": "2026-11-27",
+        "tipo": "venda_chapa",
+        "peso": 5640,
+        "parceiro": "HARMONY EMBALAGENS LTDA",
+        "nota": "28073",
+        "arquivo": "28073 HARMONY.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T14:27:04.372Z"
+      },
+      {
+        "id": "1796048824373_ygoa5l",
+        "data": "2026-11-29",
+        "tipo": "venda_chapa",
+        "peso": 4690,
+        "parceiro": "STAR VALE CARTONAGENS LTDA",
+        "nota": "28083",
+        "arquivo": "28083 STAR VALE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T14:27:04.373Z"
+      },
+      {
+        "id": "1796048824374_jkm03h",
+        "data": "2026-11-29",
+        "tipo": "venda_chapa",
+        "peso": 6030,
+        "parceiro": "STAR VALE CARTONAGENS LTDA",
+        "nota": "28084",
+        "arquivo": "28084 STAR VALE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T14:27:04.374Z"
+      },
+      {
+        "id": "1796048824375_236pgl",
+        "data": "2026-11-29",
+        "tipo": "venda_chapa",
+        "peso": 3728,
+        "parceiro": "F DALL PIZZOL INDUSTRIA - ME",
+        "nota": "28085",
+        "arquivo": "28085 F DALL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T14:27:04.375Z"
+      },
+      {
+        "id": "1796048824376_kgnak3",
+        "data": "2026-11-29",
+        "tipo": "venda_chapa",
+        "peso": 2135,
+        "parceiro": "LOSSO & RUNDBUCHNER EMBALAGENS LTDA",
+        "nota": "28086",
+        "arquivo": "28086 LOSSO.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T14:27:04.376Z"
+      },
+      {
+        "id": "1796048824377_wvmj3l",
+        "data": "2026-11-30",
+        "tipo": "venda_chapa",
+        "peso": 4110,
+        "parceiro": "HARMONY EMBALAGENS LTDA",
+        "nota": "28092",
+        "arquivo": "28092 HARMONY.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-30T14:27:04.377Z"
       }
     ]
   },
