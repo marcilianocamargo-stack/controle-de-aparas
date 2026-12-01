@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T13:40:41.413Z",
+  "geradoEm": "2026-12-01T14:35:30.222Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -5451,6 +5451,17 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-12-01T13:40:41.463Z"
+      },
+      {
+        "id": "1796135730222_aw4ur2",
+        "data": "2026-11-28",
+        "tipo": "compra_bobina",
+        "peso": 25080,
+        "parceiro": "PIQUIRI INDUSTRIA E COMERCIO DE PAPEIS LTDA",
+        "nota": "28077",
+        "devolucao": false,
+        "origem": "manual",
+        "criadoEm": "2026-12-01T14:35:30.222Z"
       }
     ]
   },
