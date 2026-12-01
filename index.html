@@ -430,9 +430,22 @@ textarea {
 const LS_LANC = 'aparas_lancamentos_v1';
 const LS_FECH = 'aparas_fechamentos_v1';
 const LS_FILA = 'aparas_fila_revisao_v1';
+/* Lançamentos excluídos ({ id: { em, nota, mes, motivo } }). Vai junto no "Publicar"
+   e é lido de volta ao abrir: sem isso, uma nota tirada do arquivo publicado (ou
+   excluída aqui antes de publicar) voltava do outro lado na próxima publicação. */
+const LS_EXCL = 'aparas_excluidos_v1';
 
 function lerLS(key) { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch (e) { return {}; } }
 function gravarLS(key, obj) { localStorage.setItem(key, JSON.stringify(obj)); }
+
+function registrarExclusao(itens, motivo) {
+  const excl = lerLS(LS_EXCL);
+  const em = new Date().toISOString();
+  itens.forEach(it => {
+    if (it && it.id) excl[it.id] = { em, nota: it.nota || '', mes: (it.data || '').slice(0, 7), motivo: motivo || 'excluído no app' };
+  });
+  gravarLS(LS_EXCL, excl);
+}
 
 function chaveMes(dataStr) { return dataStr.slice(0, 7); } // 'YYYY-MM'
 
@@ -633,6 +646,7 @@ function renderLista() {
   }));
   lista.querySelectorAll('.entry-del').forEach(b => b.addEventListener('click', () => {
     if (!confirm('Excluir este lançamento?')) return;
+    registrarExclusao(getLancamentos(mesLancarAtivo).filter(x => x.id === b.dataset.id));
     const arr = getLancamentos(mesLancarAtivo).filter(x => x.id !== b.dataset.id);
     salvarLancamentos(mesLancarAtivo, arr);
     renderLista();
@@ -712,7 +726,8 @@ function salvarEdicaoInline(id) {
     devolucao: el.querySelector('.ed-devolucao').checked,
     origem: original ? original.origem : 'manual',
     arquivo: original ? original.arquivo : undefined,
-    criadoEm: original ? original.criadoEm : new Date().toISOString()
+    criadoEm: original ? original.criadoEm : new Date().toISOString(),
+    alteradoEm: new Date().toISOString()   // a versão mais nova vence quando junta com o publicado
   };
 
   const mesNovo = chaveMes(data);
@@ -1589,6 +1604,7 @@ document.getElementById('btnResetarMes').addEventListener('click', async () => {
 
   if (!confirm('Isso vai apagar todos os ' + qtdLanc + ' lançamento(s) e o fechamento de ' + nomeMes(mes) + '. Não pode ser desfeito. Confirma?')) return;
 
+  registrarExclusao(getLancamentos(mes), 'mês limpo no app');
   salvarLancamentos(mes, []);
   apagarFechamento(mes);
 
@@ -1681,7 +1697,7 @@ const GH_PATH = 'dados-aparas.json';
 const GH_TOKEN_KEY = 'aparasGhToken';
 
 function payloadPublicacao() {
-  return { geradoEm: new Date().toISOString(), lancamentos: lerLS(LS_LANC), fechamentos: lerLS(LS_FECH) };
+  return { geradoEm: new Date().toISOString(), lancamentos: lerLS(LS_LANC), fechamentos: lerLS(LS_FECH), excluidos: lerLS(LS_EXCL) };
 }
 
 function utf8ParaBase64(str) {
@@ -1757,8 +1773,12 @@ document.getElementById('btnBaixarJson').addEventListener('click', () => {
    (o "principal"); os demais são apenas consulta. Nos demais, os dados locais são
    substituídos pelos publicados a cada abertura — eles só espelham o que veio do
    principal, nunca misturam lançamentos feitos por engano no próprio aparelho.
-   Já no principal, mescla sem apagar nada que ainda não foi publicado (união por id
-   nos lançamentos; fechamento só é trocado se o publicado for mais recente). */
+   Já no principal, mescla sem perder nada que ainda não foi publicado:
+   - exclusões (daqui ou do arquivo publicado) se somam e tiram o lançamento dos dois lados;
+   - lançamento novo do publicado entra; o que só existe aqui fica;
+   - mesmo id dos dois lados: vale o de alteradoEm mais recente (correção de peso feita
+     no arquivo publicado chega aqui; edição feita aqui e ainda não publicada fica);
+   - fechamento só é trocado se o publicado for mais recente. */
 async function carregarDadosPublicados() {
   try {
     const r = await fetch('./' + GH_PATH + '?t=' + Date.now(), { cache: 'no-store' });
@@ -1768,15 +1788,35 @@ async function carregarDadosPublicados() {
     if (!getTokenSalvo()) {
       gravarLS(LS_LANC, publicado.lancamentos || {});
       gravarLS(LS_FECH, publicado.fechamentos || {});
+      gravarLS(LS_EXCL, publicado.excluidos || {});
       return;
     }
 
+    const excl = Object.assign({}, publicado.excluidos || {}, lerLS(LS_EXCL));
+    gravarLS(LS_EXCL, excl);
+
     const lancLocal = lerLS(LS_LANC);
+    const mesDoId = {};
+    Object.keys(lancLocal).forEach(mes => {
+      lancLocal[mes] = (lancLocal[mes] || []).filter(x => !excl[x.id]);
+      lancLocal[mes].forEach(x => { mesDoId[x.id] = mes; });
+    });
     Object.entries(publicado.lancamentos || {}).forEach(([mes, itensPub]) => {
-      const itensLocal = lancLocal[mes] || [];
-      const idsLocais = new Set(itensLocal.map(x => x.id));
-      const novos = (itensPub || []).filter(x => !idsLocais.has(x.id));
-      if (novos.length) lancLocal[mes] = itensLocal.concat(novos);
+      (itensPub || []).forEach(pub => {
+        if (!pub || excl[pub.id]) return;
+        const mesLocal = mesDoId[pub.id];
+        if (mesLocal === undefined) {
+          (lancLocal[mes] = lancLocal[mes] || []).push(pub);
+          mesDoId[pub.id] = mes;
+          return;
+        }
+        const loc = lancLocal[mesLocal].find(x => x.id === pub.id);
+        if (pub.alteradoEm && (!loc.alteradoEm || pub.alteradoEm > loc.alteradoEm)) {
+          lancLocal[mesLocal] = lancLocal[mesLocal].filter(x => x.id !== pub.id);
+          (lancLocal[mes] = lancLocal[mes] || []).push(pub);
+          mesDoId[pub.id] = mes;
+        }
+      });
     });
     gravarLS(LS_LANC, lancLocal);
 

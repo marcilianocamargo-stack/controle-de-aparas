@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T14:38:53.303Z",
+  "geradoEm": "2026-12-01T20:46:56.913Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -4757,30 +4757,6 @@
         "criadoEm": "2026-11-13T17:33:34.483Z"
       },
       {
-        "id": "1794591214484_oz4egl",
-        "data": "2026-11-12",
-        "tipo": "venda_chapa",
-        "peso": 1265,
-        "parceiro": "PCBOX EMBALAGENS LTDA",
-        "nota": "27967",
-        "arquivo": "27967 PCBOX.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-13T17:33:34.484Z"
-      },
-      {
-        "id": "1794591214485_m1maqn",
-        "data": "2026-11-12",
-        "tipo": "venda_chapa",
-        "peso": 1165,
-        "parceiro": "IPE EMBALAGENS LTDA",
-        "nota": "27970",
-        "arquivo": "27970 IPE.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-13T17:33:34.485Z"
-      },
-      {
         "id": "1794591214486_yryvic",
         "data": "2026-11-13",
         "tipo": "venda_chapa",
@@ -4844,13 +4820,14 @@
         "id": "1794845670429_4uhhsl",
         "data": "2026-11-15",
         "tipo": "venda_chapa",
-        "peso": 2140,
+        "peso": 1860,
         "parceiro": "R R STELLA EMBALAGENS",
         "nota": "27982",
         "arquivo": "27982 RR STELLA.pdf",
         "devolucao": false,
         "origem": "pdf",
-        "criadoEm": "2026-11-16T16:14:30.429Z"
+        "criadoEm": "2026-11-16T16:14:30.429Z",
+        "alteradoEm": "2026-12-01T20:46:56.913Z"
       },
       {
         "id": "1794845670430_x6ahgu",
@@ -4875,18 +4852,6 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-11-16T16:14:30.431Z"
-      },
-      {
-        "id": "1794845670432_j8bykq",
-        "data": "2026-11-16",
-        "tipo": "venda_chapa",
-        "peso": 1265,
-        "parceiro": "PCBOX EMBALAGENS LTDA",
-        "nota": "27985",
-        "arquivo": "27985 PCBOX.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-16T16:14:30.432Z"
       },
       {
         "id": "1794845670433_6btuxd",
@@ -5544,6 +5509,26 @@
       "estoqueFinal": 282072,
       "meta": 8,
       "fechadoEm": "2026-12-01T14:37:48.499Z"
+    }
+  },
+  "excluidos": {
+    "1794591214484_oz4egl": {
+      "em": "2026-12-01T20:46:56.913Z",
+      "nota": "27967",
+      "mes": "2026-11",
+      "motivo": "cancelada, reemitida na 27985"
+    },
+    "1794591214485_m1maqn": {
+      "em": "2026-12-01T20:46:56.913Z",
+      "nota": "27970",
+      "mes": "2026-11",
+      "motivo": "cancelada, reemitida na 27986"
+    },
+    "1794845670432_j8bykq": {
+      "em": "2026-12-01T20:46:56.913Z",
+      "nota": "27985",
+      "mes": "2026-11",
+      "motivo": "cancelada, o pedido saiu de novo na 28001"
     }
   }
 }
