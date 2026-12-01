@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T17:23:16.250Z",
+  "geradoEm": "2026-12-01T13:40:41.413Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -5391,6 +5391,66 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-11-30T17:23:16.252Z"
+      },
+      {
+        "id": "1796132441323_bwlork",
+        "data": "2026-11-30",
+        "tipo": "venda_papel_ondulado",
+        "peso": 4580,
+        "parceiro": "M Z CRUZ ESTOFADOS - ME",
+        "nota": "28094",
+        "arquivo": "28094 M Z CRUZ.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-01T13:40:41.323Z"
+      },
+      {
+        "id": "1796132441324_z4giw0",
+        "data": "2026-11-30",
+        "tipo": "venda_papel_ondulado",
+        "peso": 2870,
+        "parceiro": "A J RORATO & CIA LTDA",
+        "nota": "28095",
+        "arquivo": "28095 A J RORATO.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-01T13:40:41.324Z"
+      },
+      {
+        "id": "1796132441325_2ziffz",
+        "data": "2026-11-30",
+        "tipo": "venda_papel_ondulado",
+        "peso": 1150,
+        "parceiro": "TRES PONTOS DISTRIBUIDORA DE PAPEIS LTDA",
+        "nota": "28096",
+        "arquivo": "28096 TRÊS PONTOS.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-01T13:40:41.325Z"
+      },
+      {
+        "id": "1796132441326_b4jugu",
+        "data": "2026-11-30",
+        "tipo": "venda_chapa",
+        "peso": 2280,
+        "parceiro": "LOSSO & RUNDBUCHNER EMBALAGENS LTDA",
+        "nota": "28097",
+        "arquivo": "28097 LOSSO.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-01T13:40:41.326Z"
+      },
+      {
+        "id": "1796132441463_bvq8pu",
+        "data": "2026-11-30",
+        "tipo": "venda_apara",
+        "peso": 22900,
+        "parceiro": "PIQUIRI INDUSTRIA E COMERCIO DE PAPEIS LTDA",
+        "nota": "1503",
+        "arquivo": "NF 1503 PIQUIRI - APARAS - simples remessa.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-01T13:40:41.463Z"
       }
     ]
   },
