@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T20:46:56.913Z",
+  "geradoEm": "2026-12-02T13:42:53.969Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -4445,42 +4445,6 @@
     ],
     "2026-11": [
       {
-        "id": "1793711187531_12pjey",
-        "data": "2026-11-01",
-        "tipo": "venda_chapa",
-        "peso": 1810,
-        "parceiro": "RENOVAPEL RECICLAGEM DE PAPEIS LTDA",
-        "nota": "27893",
-        "arquivo": "27893 RENOVAPEL.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-03T13:06:27.531Z"
-      },
-      {
-        "id": "1793711187532_l2w76g",
-        "data": "2026-11-01",
-        "tipo": "venda_chapa",
-        "peso": 2140,
-        "parceiro": "TOLECAIXAS - INDUSTRIA E COMERCIO DE CAIXAS LTDA",
-        "nota": "27894",
-        "arquivo": "27894 TOLECAIXAS.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-03T13:06:27.532Z"
-      },
-      {
-        "id": "1793711187533_0wuo3j",
-        "data": "2026-11-01",
-        "tipo": "venda_chapa",
-        "peso": 5180,
-        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
-        "nota": "27895",
-        "arquivo": "27895 RM.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-03T13:06:27.533Z"
-      },
-      {
         "id": "1793711187534_1vran9",
         "data": "2026-11-02",
         "tipo": "venda_papel_ondulado",
@@ -4493,18 +4457,6 @@
         "criadoEm": "2026-11-03T13:06:27.534Z"
       },
       {
-        "id": "1794591214462_hil3rz",
-        "data": "2026-11-01",
-        "tipo": "venda_chapa",
-        "peso": 1170,
-        "parceiro": "ANSELMO - IND E COMERCIO DE EMBALAGEM LTDA",
-        "nota": "27892",
-        "arquivo": "27892 ANSELMO.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-13T17:33:34.462Z"
-      },
-      {
         "id": "1794591214463_rwi1e8",
         "data": "2026-11-04",
         "tipo": "venda_papel_ondulado",
@@ -4515,18 +4467,6 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-11-13T17:33:34.463Z"
-      },
-      {
-        "id": "1794591214464_hs6fg7",
-        "data": "2026-11-04",
-        "tipo": "venda_papel_ondulado",
-        "peso": 4440,
-        "parceiro": "Z P BICAIO INDUSTRIA COMERCIO EXPORTACAO EIRELI",
-        "nota": "27911",
-        "arquivo": "27911 Z P BICAIO.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-13T17:33:34.464Z"
       },
       {
         "id": "1794591214465_ld7v8d",
@@ -4563,18 +4503,6 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-11-13T17:33:34.467Z"
-      },
-      {
-        "id": "1794591214468_avxf4v",
-        "data": "2026-11-05",
-        "tipo": "venda_chapa",
-        "peso": 4990,
-        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
-        "nota": "27917",
-        "arquivo": "27917 RM EMBALAGENS.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-13T17:33:34.468Z"
       },
       {
         "id": "1794591214469_1b0n3f",
@@ -4697,30 +4625,6 @@
         "criadoEm": "2026-11-13T17:33:34.478Z"
       },
       {
-        "id": "1794591214479_5mhxkf",
-        "data": "2026-11-11",
-        "tipo": "venda_chapa",
-        "peso": 500,
-        "parceiro": "PCBOX EMBALAGENS LTDA",
-        "nota": "27952",
-        "arquivo": "27952 PC BOX.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-13T17:33:34.479Z"
-      },
-      {
-        "id": "1794591214480_0krw0w",
-        "data": "2026-11-11",
-        "tipo": "venda_papel_ondulado",
-        "peso": 5230,
-        "parceiro": "Z P BICAIO INDUSTRIA COMERCIO EXPORTACAO EIRELI",
-        "nota": "27960",
-        "arquivo": "27960 Z P BICAIO.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-13T17:33:34.480Z"
-      },
-      {
         "id": "1794591214481_h4lk48",
         "data": "2026-11-11",
         "tipo": "venda_chapa",
@@ -4803,31 +4707,6 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-11-16T16:14:30.427Z"
-      },
-      {
-        "id": "1794845670428_43ut5j",
-        "data": "2026-11-15",
-        "tipo": "venda_chapa",
-        "peso": 1760,
-        "parceiro": "ANSELMO - IND E COMERCIO DE EMBALAGEM LTDA",
-        "nota": "27981",
-        "arquivo": "27981 ANSELMO.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-16T16:14:30.428Z"
-      },
-      {
-        "id": "1794845670429_4uhhsl",
-        "data": "2026-11-15",
-        "tipo": "venda_chapa",
-        "peso": 1860,
-        "parceiro": "R R STELLA EMBALAGENS",
-        "nota": "27982",
-        "arquivo": "27982 RR STELLA.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-16T16:14:30.429Z",
-        "alteradoEm": "2026-12-01T20:46:56.913Z"
       },
       {
         "id": "1794845670430_x6ahgu",
@@ -5046,18 +4925,6 @@
         "criadoEm": "2026-11-27T13:52:25.730Z"
       },
       {
-        "id": "1795787545731_1chn0f",
-        "data": "2026-11-23",
-        "tipo": "venda_chapa",
-        "peso": 6720,
-        "parceiro": "CARPELL LTDA",
-        "nota": "28038",
-        "arquivo": "28038 CARPELL.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-27T13:52:25.731Z"
-      },
-      {
         "id": "1795787545732_10eef8",
         "data": "2026-11-23",
         "tipo": "venda_chapa",
@@ -5178,18 +5045,6 @@
         "criadoEm": "2026-11-27T13:52:25.741Z"
       },
       {
-        "id": "1795787545742_7y3z7n",
-        "data": "2026-11-25",
-        "tipo": "venda_chapa",
-        "peso": 2370,
-        "parceiro": "IPE EMBALAGENS LTDA",
-        "nota": "28061",
-        "arquivo": "28061 IPE.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-27T13:52:25.742Z"
-      },
-      {
         "id": "1795787545743_lyv5og",
         "data": "2026-11-26",
         "tipo": "venda_chapa",
@@ -5248,18 +5103,6 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-11-30T14:27:04.373Z"
-      },
-      {
-        "id": "1796048824374_jkm03h",
-        "data": "2026-11-29",
-        "tipo": "venda_chapa",
-        "peso": 6030,
-        "parceiro": "STAR VALE CARTONAGENS LTDA",
-        "nota": "28084",
-        "arquivo": "28084 STAR VALE.pdf",
-        "devolucao": false,
-        "origem": "pdf",
-        "criadoEm": "2026-11-30T14:27:04.374Z"
       },
       {
         "id": "1796048824375_236pgl",
@@ -5474,6 +5317,197 @@
         "devolucao": false,
         "origem": "manual",
         "criadoEm": "2026-12-01T14:35:30.222Z"
+      },
+      {
+        "id": "1794845670429_4uhhsl",
+        "data": "2026-11-15",
+        "tipo": "venda_chapa",
+        "peso": 1860,
+        "parceiro": "R R STELLA EMBALAGENS",
+        "nota": "27982",
+        "arquivo": "27982 RR STELLA.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-11-16T16:14:30.429Z",
+        "alteradoEm": "2026-12-01T20:46:56.913Z"
+      },
+      {
+        "id": "1794591214462_hil3rz",
+        "data": "2026-11-01",
+        "tipo": "venda_chapa",
+        "peso": 1177,
+        "parceiro": "ANSELMO - IND E COMERCIO DE EMBALAGEM LTDA",
+        "nota": "27892",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "27892 ANSELMO.pdf",
+        "criadoEm": "2026-11-13T17:33:34.462Z",
+        "alteradoEm": "2026-12-02T13:21:27.572Z"
+      },
+      {
+        "id": "1793711187531_12pjey",
+        "data": "2026-11-01",
+        "tipo": "venda_chapa",
+        "peso": 1815,
+        "parceiro": "RENOVAPEL RECICLAGEM DE PAPEIS LTDA",
+        "nota": "27893",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "27893 RENOVAPEL.pdf",
+        "criadoEm": "2026-11-03T13:06:27.531Z",
+        "alteradoEm": "2026-12-02T13:21:40.890Z"
+      },
+      {
+        "id": "1793711187532_l2w76g",
+        "data": "2026-11-01",
+        "tipo": "venda_chapa",
+        "peso": 2148,
+        "parceiro": "TOLECAIXAS - INDUSTRIA E COMERCIO DE CAIXAS LTDA",
+        "nota": "27894",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "27894 TOLECAIXAS.pdf",
+        "criadoEm": "2026-11-03T13:06:27.532Z",
+        "alteradoEm": "2026-12-02T13:22:01.523Z"
+      },
+      {
+        "id": "1793711187533_0wuo3j",
+        "data": "2026-11-01",
+        "tipo": "venda_chapa",
+        "peso": 5186,
+        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
+        "nota": "27895",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "27895 RM.pdf",
+        "criadoEm": "2026-11-03T13:06:27.533Z",
+        "alteradoEm": "2026-12-02T13:22:20.941Z"
+      },
+      {
+        "id": "1794591214464_hs6fg7",
+        "data": "2026-11-04",
+        "tipo": "venda_papel_ondulado",
+        "peso": 4441,
+        "parceiro": "Z P BICAIO INDUSTRIA COMERCIO EXPORTACAO EIRELI",
+        "nota": "27911",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "27911 Z P BICAIO.pdf",
+        "criadoEm": "2026-11-13T17:33:34.464Z",
+        "alteradoEm": "2026-12-02T13:23:25.988Z"
+      },
+      {
+        "id": "1794591214468_avxf4v",
+        "data": "2026-11-05",
+        "tipo": "venda_chapa",
+        "peso": 4995,
+        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
+        "nota": "27917",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "27917 RM EMBALAGENS.pdf",
+        "criadoEm": "2026-11-13T17:33:34.468Z",
+        "alteradoEm": "2026-12-02T13:24:17.653Z"
+      },
+      {
+        "id": "1794591214479_5mhxkf",
+        "data": "2026-11-11",
+        "tipo": "venda_chapa",
+        "peso": 502,
+        "parceiro": "PCBOX EMBALAGENS LTDA",
+        "nota": "27952",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "27952 PC BOX.pdf",
+        "criadoEm": "2026-11-13T17:33:34.479Z",
+        "alteradoEm": "2026-12-02T13:27:17.597Z"
+      },
+      {
+        "id": "1794591214480_0krw0w",
+        "data": "2026-11-11",
+        "tipo": "venda_papel_ondulado",
+        "peso": 5234,
+        "parceiro": "Z P BICAIO INDUSTRIA COMERCIO EXPORTACAO EIRELI",
+        "nota": "27960",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "27960 Z P BICAIO.pdf",
+        "criadoEm": "2026-11-13T17:33:34.480Z",
+        "alteradoEm": "2026-12-02T13:27:41.760Z"
+      },
+      {
+        "id": "1794845670428_43ut5j",
+        "data": "2026-11-15",
+        "tipo": "venda_chapa",
+        "peso": 1708,
+        "parceiro": "ANSELMO - IND E COMERCIO DE EMBALAGEM LTDA",
+        "nota": "27981",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "27981 ANSELMO.pdf",
+        "criadoEm": "2026-11-16T16:14:30.428Z",
+        "alteradoEm": "2026-12-02T13:30:41.210Z"
+      },
+      {
+        "id": "1795787545731_1chn0f",
+        "data": "2026-11-23",
+        "tipo": "venda_chapa",
+        "peso": 3618,
+        "parceiro": "CARPELL LTDA",
+        "nota": "28038",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "28038 CARPELL.pdf",
+        "criadoEm": "2026-11-27T13:52:25.731Z",
+        "alteradoEm": "2026-12-02T13:35:26.490Z"
+      },
+      {
+        "id": "1795787545742_7y3z7n",
+        "data": "2026-11-25",
+        "tipo": "venda_chapa",
+        "peso": 2375,
+        "parceiro": "IPE EMBALAGENS LTDA",
+        "nota": "28061",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "28061 IPE.pdf",
+        "criadoEm": "2026-11-27T13:52:25.742Z",
+        "alteradoEm": "2026-12-02T13:37:36.072Z"
+      },
+      {
+        "id": "1796218768245_iddcu",
+        "data": "2026-11-27",
+        "tipo": "venda_chapa",
+        "peso": 2106,
+        "parceiro": "ABAPEL",
+        "nota": "28071",
+        "devolucao": false,
+        "origem": "manual",
+        "criadoEm": "2026-12-02T13:39:28.245Z"
+      },
+      {
+        "id": "1796048824374_jkm03h",
+        "data": "2026-11-29",
+        "tipo": "venda_chapa",
+        "peso": 6030,
+        "parceiro": "STAR VALE CARTONAGENS LTDA",
+        "nota": "28084",
+        "devolucao": false,
+        "origem": "pdf",
+        "arquivo": "28084 STAR VALE.pdf",
+        "criadoEm": "2026-11-30T14:27:04.374Z",
+        "alteradoEm": "2026-12-02T13:40:34.135Z"
+      },
+      {
+        "id": "1796218922225_stm5g",
+        "data": "2026-11-30",
+        "tipo": "venda_chapa",
+        "peso": 100,
+        "parceiro": "HARMONY EMBALAGENS LTDA",
+        "nota": "28093",
+        "devolucao": false,
+        "origem": "manual",
+        "criadoEm": "2026-12-02T13:42:02.225Z"
       }
     ]
   },
