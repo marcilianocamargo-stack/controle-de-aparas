@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T13:42:56.933Z",
+  "geradoEm": "2026-12-07T13:27:27.323Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -5508,6 +5508,236 @@
         "devolucao": false,
         "origem": "manual",
         "criadoEm": "2026-12-02T13:42:02.225Z"
+      }
+    ],
+    "2026-12": [
+      {
+        "id": "1796650047323_ma2s54",
+        "data": "2026-12-01",
+        "tipo": "venda_chapa",
+        "peso": 1080,
+        "parceiro": "F DALL PIZZOL INDUSTRIA - ME",
+        "nota": "28098",
+        "arquivo": "28098 F DALL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.323Z"
+      },
+      {
+        "id": "1796650047324_kotwo9",
+        "data": "2026-12-01",
+        "tipo": "venda_chapa",
+        "peso": 2330,
+        "parceiro": "TOLECAIXAS - INDUSTRIA E COMERCIO DE CAIXAS LTDA",
+        "nota": "28101",
+        "arquivo": "28101 TOLECAIXAS.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.324Z"
+      },
+      {
+        "id": "1796650047325_qjf0g8",
+        "data": "2026-12-01",
+        "tipo": "venda_papel_ondulado",
+        "peso": 6380,
+        "parceiro": "DABLIOGE COMERCIO LTDA",
+        "nota": "28103",
+        "arquivo": "28103 DABLIOGE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.325Z"
+      },
+      {
+        "id": "1796650047326_26ihck",
+        "data": "2026-12-02",
+        "tipo": "venda_chapa",
+        "peso": 1050,
+        "parceiro": "FORBOX - SOLUCAO EM CAIXAS DE PAPELAO LTDA",
+        "nota": "28106",
+        "arquivo": "28106 FORBOX.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.326Z"
+      },
+      {
+        "id": "1796650047327_djjua9",
+        "data": "2026-12-02",
+        "tipo": "venda_chapa",
+        "peso": 950,
+        "parceiro": "CARTOMILL EMBALAGENS LTDA",
+        "nota": "28107",
+        "arquivo": "28107 CARTOMILL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.327Z"
+      },
+      {
+        "id": "1796650047328_h64bbq",
+        "data": "2026-12-02",
+        "tipo": "venda_chapa",
+        "peso": 3502,
+        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
+        "nota": "28108",
+        "arquivo": "28108 RM.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.328Z"
+      },
+      {
+        "id": "1796650047329_dqie7u",
+        "data": "2026-12-02",
+        "tipo": "venda_chapa",
+        "peso": 1320,
+        "parceiro": "RENOVAPEL RECICLAGEM DE PAPEIS LTDA",
+        "nota": "28110",
+        "arquivo": "28110 RENOVAPEL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.329Z"
+      },
+      {
+        "id": "1796650047330_yzgndj",
+        "data": "2026-12-02",
+        "tipo": "venda_chapa",
+        "peso": 4282,
+        "parceiro": "ANSELMO - IND E COMERCIO DE EMBALAGEM LTDA",
+        "nota": "28112",
+        "arquivo": "28112 ANSELMO.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.330Z"
+      },
+      {
+        "id": "1796650047331_w6ck8z",
+        "data": "2026-12-03",
+        "tipo": "venda_chapa",
+        "peso": 1242,
+        "parceiro": "PCBOX EMBALAGENS LTDA",
+        "nota": "28113",
+        "arquivo": "28113 PCBOX.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.331Z"
+      },
+      {
+        "id": "1796650047332_809c34",
+        "data": "2026-12-03",
+        "tipo": "venda_chapa",
+        "peso": 3570,
+        "parceiro": "IPE EMBALAGENS LTDA",
+        "nota": "28114",
+        "arquivo": "28114 IPE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.332Z"
+      },
+      {
+        "id": "1796650047333_yxjxi8",
+        "data": "2026-12-03",
+        "tipo": "venda_chapa",
+        "peso": 3275,
+        "parceiro": "ABAPEL COMERCIO DE EMBALAGENS LTDA",
+        "nota": "28122",
+        "arquivo": "28122 ABAPEL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.333Z"
+      },
+      {
+        "id": "1796650047334_532ks9",
+        "data": "2026-12-03",
+        "tipo": "venda_papel_ondulado",
+        "peso": 2138,
+        "parceiro": "ABAPEL COMERCIO DE EMBALAGENS LTDA",
+        "nota": "28123",
+        "arquivo": "28123 ABAPEL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.334Z"
+      },
+      {
+        "id": "1796650047335_4g1o2x",
+        "data": "2026-12-03",
+        "tipo": "venda_papel_ondulado",
+        "peso": 4877,
+        "parceiro": "Z P BICAIO INDUSTRIA COMERCIO EXPORTACAO EIRELI",
+        "nota": "28124",
+        "arquivo": "28124 ZP BICAIO.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.335Z"
+      },
+      {
+        "id": "1796650047336_o17cel",
+        "data": "2026-12-03",
+        "tipo": "venda_papel_ondulado",
+        "peso": 348,
+        "parceiro": "ZANUTTO HOME AND GARDEN LTDA",
+        "nota": "28125",
+        "arquivo": "28125 ZANUTTO.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.336Z"
+      },
+      {
+        "id": "1796650047337_a6mkg6",
+        "data": "2026-12-03",
+        "tipo": "venda_chapa",
+        "peso": 550,
+        "parceiro": "ABAPEL COMERCIO DE EMBALAGENS LTDA",
+        "nota": "28126",
+        "arquivo": "28126 ABAPEL - COMPLEMENTAR NF 28122.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.337Z"
+      },
+      {
+        "id": "1796650047338_v5juxv",
+        "data": "2026-12-03",
+        "tipo": "venda_chapa",
+        "peso": 6255,
+        "parceiro": "HARMONY EMBALAGENS LTDA",
+        "nota": "28127",
+        "arquivo": "28127 HARMONY.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.338Z"
+      },
+      {
+        "id": "1796650047339_my5srv",
+        "data": "2026-12-06",
+        "tipo": "venda_chapa",
+        "peso": 4467,
+        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
+        "nota": "28130",
+        "arquivo": "28130 RM.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.339Z"
+      },
+      {
+        "id": "1796650047340_pgdcrq",
+        "data": "2026-12-06",
+        "tipo": "venda_chapa",
+        "peso": 6320,
+        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
+        "nota": "28131",
+        "arquivo": "28131 RM.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.340Z"
+      },
+      {
+        "id": "1796650047341_8v6515",
+        "data": "2026-12-06",
+        "tipo": "venda_chapa",
+        "peso": 4716,
+        "parceiro": "CARPELL LTDA",
+        "nota": "28132",
+        "arquivo": "28132 CARPELL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-07T13:27:27.341Z"
       }
     ]
   },
