@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T13:27:27.323Z",
+  "geradoEm": "2026-12-11T17:00:59.709Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -5738,6 +5738,126 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-12-07T13:27:27.341Z"
+      },
+      {
+        "id": "1797008459709_0og98l",
+        "data": "2026-12-09",
+        "tipo": "venda_chapa",
+        "peso": 5030,
+        "parceiro": "ANSELMO - IND E COMERCIO DE EMBALAGEM LTDA",
+        "nota": "28147",
+        "arquivo": "28147 ANSELMO.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.709Z"
+      },
+      {
+        "id": "1797008459710_jxbtwh",
+        "data": "2026-12-09",
+        "tipo": "venda_chapa",
+        "peso": 1934,
+        "parceiro": "HARMONY EMBALAGENS LTDA",
+        "nota": "28149",
+        "arquivo": "28149 HARMONY.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.710Z"
+      },
+      {
+        "id": "1797008459711_lcad9j",
+        "data": "2026-12-09",
+        "tipo": "venda_chapa",
+        "peso": 868,
+        "parceiro": "HARMONY EMBALAGENS LTDA",
+        "nota": "28150",
+        "arquivo": "28150 HARMONY - COMPLEMENTAR 28149.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.711Z"
+      },
+      {
+        "id": "1797008459712_8tffyq",
+        "data": "2026-12-09",
+        "tipo": "venda_chapa",
+        "peso": 5444,
+        "parceiro": "ABAPEL COMERCIO DE EMBALAGENS LTDA",
+        "nota": "28151",
+        "arquivo": "28151 ABAPEL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.712Z"
+      },
+      {
+        "id": "1797008459713_75tv9c",
+        "data": "2026-12-09",
+        "tipo": "venda_papel_ondulado",
+        "peso": 2400,
+        "parceiro": "ATALAIA - DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA",
+        "nota": "28152",
+        "arquivo": "28152 ATALAIA.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.713Z"
+      },
+      {
+        "id": "1797008459714_rg7z57",
+        "data": "2026-12-09",
+        "tipo": "venda_papel_ondulado",
+        "peso": 956,
+        "parceiro": "TRES PONTOS DISTRIBUIDORA DE PAPEIS LTDA",
+        "nota": "28153",
+        "arquivo": "28153 TRES PONTOS.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.714Z"
+      },
+      {
+        "id": "1797008459715_2haxct",
+        "data": "2026-12-09",
+        "tipo": "venda_chapa",
+        "peso": 5617,
+        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
+        "nota": "28154",
+        "arquivo": "28154 RM.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.715Z"
+      },
+      {
+        "id": "1797008459716_e6vq0y",
+        "data": "2026-12-10",
+        "tipo": "venda_chapa",
+        "peso": 1855,
+        "parceiro": "IPE EMBALAGENS LTDA",
+        "nota": "28155",
+        "arquivo": "28155 IPE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.716Z"
+      },
+      {
+        "id": "1797008459717_fny0jh",
+        "data": "2026-12-10",
+        "tipo": "venda_papel_ondulado",
+        "peso": 15,
+        "parceiro": "METALURGICA FENOBRAS LTDA",
+        "nota": "28156",
+        "arquivo": "28156 FENOBRAS.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.717Z"
+      },
+      {
+        "id": "1797008459718_4x0x51",
+        "data": "2026-12-11",
+        "tipo": "venda_chapa",
+        "peso": 4987,
+        "parceiro": "ABAPEL COMERCIO DE EMBALAGENS LTDA",
+        "nota": "28167",
+        "arquivo": "28167 ABAPEL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-11T17:00:59.718Z"
       }
     ]
   },
