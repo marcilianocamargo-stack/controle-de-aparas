@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T17:05:59.996Z",
+  "geradoEm": "2026-12-14T16:57:05.348Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -5882,6 +5882,102 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-12-11T17:05:59.997Z"
+      },
+      {
+        "id": "1797267425348_snz882",
+        "data": "2026-12-11",
+        "tipo": "venda_chapa",
+        "peso": 840,
+        "parceiro": "28.781.480 GUILHERME LOPES",
+        "nota": "28168",
+        "arquivo": "28168 GUILHERME.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-14T16:57:05.348Z"
+      },
+      {
+        "id": "1797267425349_lk5w2f",
+        "data": "2026-12-11",
+        "tipo": "venda_chapa",
+        "peso": 6160,
+        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
+        "nota": "28169",
+        "arquivo": "28169 RM EMBALAGENS.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-14T16:57:05.349Z"
+      },
+      {
+        "id": "1797267425350_u9hcmj",
+        "data": "2026-12-13",
+        "tipo": "venda_chapa",
+        "peso": 5470,
+        "parceiro": "ANSELMO - IND E COMERCIO DE EMBALAGEM LTDA",
+        "nota": "28173",
+        "arquivo": "28173 ANSELMO.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-14T16:57:05.350Z"
+      },
+      {
+        "id": "1797267425351_4dx1d9",
+        "data": "2026-12-13",
+        "tipo": "venda_chapa",
+        "peso": 2320,
+        "parceiro": "LOSSO & RUNDBUCHNER EMBALAGENS LTDA",
+        "nota": "28174",
+        "arquivo": "28174 LOSSO.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-14T16:57:05.351Z"
+      },
+      {
+        "id": "1797267425352_p9wi82",
+        "data": "2026-12-13",
+        "tipo": "venda_papel_ondulado",
+        "peso": 2060,
+        "parceiro": "EMBALAMAIS DO BRASIL IND. E COM. DE MAQUINAS E EMB. LTDA -",
+        "nota": "28175",
+        "arquivo": "28175 EMBALAMAIS.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-14T16:57:05.352Z"
+      },
+      {
+        "id": "1797267425353_ug63m3",
+        "data": "2026-12-13",
+        "tipo": "venda_papel_ondulado",
+        "peso": 4720,
+        "parceiro": "REYPEL IMPORTADORA DE MAQUINAS LTDA",
+        "nota": "28176",
+        "arquivo": "28176 REYPEL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-14T16:57:05.353Z"
+      },
+      {
+        "id": "1797267425354_a5c6i5",
+        "data": "2026-12-13",
+        "tipo": "venda_papel_ondulado",
+        "peso": 3200,
+        "parceiro": "PREMIUM PACK EMBALAGENS LTDA",
+        "nota": "28177",
+        "arquivo": "28177 PREMIUM PACK.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-14T16:57:05.354Z"
+      },
+      {
+        "id": "1797267425355_cgq0ie",
+        "data": "2026-12-14",
+        "tipo": "venda_chapa",
+        "peso": 2890,
+        "parceiro": "F DALL PIZZOL INDUSTRIA - ME",
+        "nota": "28178",
+        "arquivo": "28178 F DALL PIZZOL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-14T16:57:05.355Z"
       }
     ]
   },
