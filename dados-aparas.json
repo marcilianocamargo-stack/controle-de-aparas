@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T16:57:05.348Z",
+  "geradoEm": "2026-12-17T17:55:05.042Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -5978,6 +5978,162 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-12-14T16:57:05.355Z"
+      },
+      {
+        "id": "1797530105042_9lhqud",
+        "data": "2026-12-14",
+        "tipo": "venda_chapa",
+        "peso": 1457,
+        "parceiro": "IPE EMBALAGENS LTDA",
+        "nota": "28186",
+        "arquivo": "28186 IPE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.042Z"
+      },
+      {
+        "id": "1797530105043_cafl8n",
+        "data": "2026-12-15",
+        "tipo": "venda_chapa",
+        "peso": 2177,
+        "parceiro": "PCBOX EMBALAGENS LTDA",
+        "nota": "28187",
+        "arquivo": "28187 PCBOX.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.043Z"
+      },
+      {
+        "id": "1797530105044_j1uc63",
+        "data": "2026-12-15",
+        "tipo": "venda_chapa",
+        "peso": 1413,
+        "parceiro": "PCBOX EMBALAGENS LTDA",
+        "nota": "28193",
+        "arquivo": "28193 PCBOX.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.044Z"
+      },
+      {
+        "id": "1797530105045_8xxo8h",
+        "data": "2026-12-15",
+        "tipo": "venda_chapa",
+        "peso": 1413,
+        "parceiro": "PCBOX EMBALAGENS LTDA",
+        "nota": "28195",
+        "arquivo": "28195 PCBOX.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.045Z"
+      },
+      {
+        "id": "1797530105046_np8dj3",
+        "data": "2026-12-15",
+        "tipo": "venda_chapa",
+        "peso": 1427,
+        "parceiro": "PCBOX EMBALAGENS LTDA",
+        "nota": "28196",
+        "arquivo": "28196 PCBOX.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.046Z"
+      },
+      {
+        "id": "1797530105047_wktn0i",
+        "data": "2026-12-15",
+        "tipo": "venda_chapa",
+        "peso": 1650,
+        "parceiro": "IPE EMBALAGENS LTDA",
+        "nota": "28197",
+        "arquivo": "28197 IPE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.047Z"
+      },
+      {
+        "id": "1797530105048_uj4pcy",
+        "data": "2026-12-15",
+        "tipo": "venda_papel_ondulado",
+        "peso": 6120,
+        "parceiro": "DABLIOGE COMERCIO LTDA",
+        "nota": "28198",
+        "arquivo": "28198 DABLIOGE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.048Z"
+      },
+      {
+        "id": "1797530105049_vhssdv",
+        "data": "2026-12-16",
+        "tipo": "venda_chapa",
+        "peso": 6402,
+        "parceiro": "STAR VALE CARTONAGENS LTDA",
+        "nota": "28199",
+        "arquivo": "28199 STAR VALE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.049Z"
+      },
+      {
+        "id": "1797530105050_ctec45",
+        "data": "2026-12-16",
+        "tipo": "venda_chapa",
+        "peso": 3445,
+        "parceiro": "STAR VALE CARTONAGENS LTDA",
+        "nota": "28200",
+        "arquivo": "28200 STAR VALE.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.050Z"
+      },
+      {
+        "id": "1797530105051_omzqth",
+        "data": "2026-12-16",
+        "tipo": "venda_chapa",
+        "peso": 1309,
+        "parceiro": "CARTOMILL EMBALAGENS LTDA",
+        "nota": "28202",
+        "arquivo": "28202 CARTOMILL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.051Z"
+      },
+      {
+        "id": "1797530105052_uzy4di",
+        "data": "2026-12-17",
+        "tipo": "venda_chapa",
+        "peso": 5847,
+        "parceiro": "R R STELLA EMBALAGENS",
+        "nota": "28207",
+        "arquivo": "28207 R R STELLA.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.052Z"
+      },
+      {
+        "id": "1797530105053_qmou3t",
+        "data": "2026-12-17",
+        "tipo": "venda_chapa",
+        "peso": 2885,
+        "parceiro": "ABAPEL COMERCIO DE EMBALAGENS LTDA",
+        "nota": "28208",
+        "arquivo": "28208 ABAPEL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.053Z"
+      },
+      {
+        "id": "1797530105054_reyssh",
+        "data": "2026-12-17",
+        "tipo": "venda_chapa",
+        "peso": 4390,
+        "parceiro": "ABAPEL COMERCIO DE EMBALAGENS LTDA",
+        "nota": "28211",
+        "arquivo": "28211 ABAPEL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-17T17:55:05.054Z"
       }
     ]
   },
