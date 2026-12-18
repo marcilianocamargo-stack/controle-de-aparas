@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T17:55:05.042Z",
+  "geradoEm": "2026-12-18T17:34:17.744Z",
   "lancamentos": {
     "2026-07": [
       {
@@ -6134,6 +6134,54 @@
         "devolucao": false,
         "origem": "pdf",
         "criadoEm": "2026-12-17T17:55:05.054Z"
+      },
+      {
+        "id": "1797615257744_r4kfrd",
+        "data": "2026-12-17",
+        "tipo": "venda_chapa",
+        "peso": 10100,
+        "parceiro": "HARMONY EMBALAGENS LTDA",
+        "nota": "28212",
+        "arquivo": "28212 HARMONY.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-18T17:34:17.744Z"
+      },
+      {
+        "id": "1797615257745_g61qmp",
+        "data": "2026-12-17",
+        "tipo": "venda_chapa",
+        "peso": 3160,
+        "parceiro": "CARPELL LTDA",
+        "nota": "28213",
+        "arquivo": "28213 CARPELL.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-18T17:34:17.745Z"
+      },
+      {
+        "id": "1797615257746_u0zg30",
+        "data": "2026-12-18",
+        "tipo": "venda_chapa",
+        "peso": 373,
+        "parceiro": "JFER INDUSTRIA E COMERCIO DE CAIXAS LTDA.",
+        "nota": "28214",
+        "arquivo": "28214 JFER.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-18T17:34:17.746Z"
+      },
+      {
+        "id": "1797615257747_hws3fx",
+        "data": "2026-12-18",
+        "tipo": "venda_chapa",
+        "peso": 1215,
+        "parceiro": "RM EMBALAGENS DE PAPELAO LTDA",
+        "nota": "28215",
+        "arquivo": "28215 RM.pdf",
+        "devolucao": false,
+        "origem": "pdf",
+        "criadoEm": "2026-12-18T17:34:17.747Z"
       }
     ]
   },
